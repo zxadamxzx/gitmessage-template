@@ -1,0 +1,33 @@
+# Commit message template for webhook-payload work.
+# Subject format: <type>(<scope>): <summary>
+# Keep the summary in the imperative mood and under 72 characters.
+#
+# Types:
+#   feat      add a capability
+#   fix       correct a defect
+#   docs      update documentation
+#   test      add or adjust tests
+#   refactor  change structure without behavior changes
+#   chore     maintenance work
+#
+# Suggested scopes for this repository:
+#   webhook   endpoint routing and request handling
+#   payload   parsing, validation, and schema checks
+#   signing   signatures, timestamps, and secrets handling
+#   delivery  queueing, retries, and delivery status
+#   retry     backoff policy and failure recovery
+#   docs      README and template guidance
+#   tests     test harness and fixtures
+#   ci        automation and checks
+#
+# Example subjects:
+#   feat(webhook): accept batch payload envelopes
+#   fix(signing): reject stale timestamp headers
+#   test(payload): cover empty event arrays
+#
+# Body:
+# Explain the reason for the change. Mention payload versions, signing
+# assumptions, or retry behavior when they affect the outcome.
+#
+# Footer:
+# Reference related issues or operational notes here.
