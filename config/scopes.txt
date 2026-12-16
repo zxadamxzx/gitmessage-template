@@ -1,0 +1,9 @@
+# Scope hints for webhook payload repositories.
+webhook: endpoint routing and request handling
+payload: parsing, validation, and schema checks
+signing: signatures, timestamps, and secret handling
+delivery: queueing, retries, and delivery status
+retry: backoff policy and failure recovery
+docs: README and template guidance
+tests: test harness and fixtures
+ci: automation and checks
